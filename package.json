@@ -1,0 +1,16 @@
+{
+  "name": "claude-claw",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "node --watch src/app.js"
+  },
+  "dependencies": {
+    "@slack/bolt": "^4.1.0",
+    "@slack/socket-mode": "^2.0.0",
+    "dotenv": "^16.4.0",
+    "uuid": "^11.0.0"
+  }
+}
